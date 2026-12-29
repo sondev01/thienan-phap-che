@@ -1,0 +1,16 @@
+{
+  "name": "thienan-phap-che",
+  "owner": {
+    "name": "Phòng Pháp chế"
+  },
+  "metadata": {
+    "description": "Skill theo vị trí của Phòng Pháp chế: 3 skill nghiệp vụ và 1 skill ghi góp ý."
+  },
+  "plugins": [
+    {
+      "name": "thienan-phap-che",
+      "source": "./",
+      "description": "Skill theo vị trí của Phòng Pháp chế: 3 skill nghiệp vụ và 1 skill ghi góp ý."
+    }
+  ]
+}
